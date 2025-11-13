@@ -25,11 +25,17 @@ header {
     cursor: pointer;
 }
 .hamburguer{
-
+    display: none;
 
 }
 
 @media (max-width: 768px) {
+    .hamburguer {
+        display: block;
+        background: none;
+        border: none;
+    }
+
     .menu {
         display: none;
         flex-direction: column;
@@ -62,7 +68,8 @@ header {
 }
 
 .menu {
-    text-decoration: nono;
+    display: flex;
+    gap: 25px;
 }
 
 .menu a {

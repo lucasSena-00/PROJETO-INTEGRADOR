@@ -21,22 +21,16 @@
         </div>
       
         <nav>
+        <ul class="menu">
+        <li><a href="#Inicio">Início</a></li>
+        <li><a href="#Sobre">Sobre</a></li>
+        <li><a href="#Loja">Barbearia</a></li>
+        <li><a href="#Contato">Contato</a></li>
+        </ul>
 
-            <ul class="menu">
-                <a href="#Inicio">Início</a>
-                <a href="#Sobre">Sobre</a>
-                <a href="#Loja">Barbearia</a>
-                <a href="#Contato">Contato</a>
-            </ul>
-
-            <button class="hamburguer" id="hamburguer" onClick={alterarVisibilidade()}> 
-                <img
-                id="menu-icon"
-                src="imagens/menu.png" 
-                alt="abrir menu" />
-            
-            </button>
-
+        <button class="hamburguer" id="hamburguer" onclick="alterarVisibilidade()">
+        <img id="menu-icon" src="imagens/menu.png" alt="abrir menu">
+        </button>
         </nav>
 
     </header>
@@ -196,16 +190,15 @@
     </footer>
 
     <script>
-        function alterarVisibilidade(){
-            const menuBurguer = document.querySelector(".hamburguer") 
-            const menu = document.querySelector(".menu") 
+    function alterarVisibilidade(){
+    const menu = document.querySelector(".menu");
 
-            if(menu.contains(".mostrar")){
-                menu.classList.remove(".mostrar")
-            }else{
-                menu.classList.add(".mostrar")
-            }
-        }
+    if(menu.classList.contains("mostrar")){
+        menu.classList.remove("mostrar");
+    } else {
+        menu.classList.add("mostrar");
+    }
+}
     </script>
 
 </body>
